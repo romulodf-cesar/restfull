@@ -20,9 +20,9 @@ public class PacienteController {
 
     @PostMapping
     @Transactional
-    public String cadastrar(@RequestBody @Valid DadosCadastroPaciente dados) {
+    public void  cadastrar(@RequestBody @Valid DadosCadastroPaciente dados) {
         repository.save(new Paciente(dados));
-        return "Cadastro do paciente realizado com sucesso";
+        
     }
 
     @GetMapping
